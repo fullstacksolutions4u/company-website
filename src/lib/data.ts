@@ -395,3 +395,86 @@ export const openRoles: OpenRole[] = [
   { title: "Technical Project Manager", department: "Delivery", location: "Remote", type: "Full-time" },
   { title: "QA Automation Engineer", department: "Engineering", location: "Remote", type: "Contract" },
 ];
+
+export type Project = {
+  slug: string; // also the screenshot name in public/projects
+  title: string;
+  category: string;
+  description: string;
+  url: string;
+};
+
+export const projects: Project[] = [
+  {
+    slug: "quickfinance",
+    title: "QuickFinance",
+    category: "Accounting Software",
+    description:
+      "AI-powered accounting for growing businesses, covering invoices, bills, banking, payroll, and GST reports.",
+    url: "https://32-237-34-86.sslip.io/",
+  },
+  {
+    slug: "easyshop",
+    title: "Easy Shop",
+    category: "E-Commerce",
+    description:
+      "An online store for electronics, fashion, home, and grocery, with category browsing, deals, and a cart.",
+    url: "https://main.dnv5l7hfekrke.amplifyapp.com/",
+  },
+  {
+    slug: "medora",
+    title: "Medora",
+    category: "Medical Equipment",
+    description:
+      "A website for a medical equipment partner serving hospitals, clinics, and families, with a product and solutions catalogue.",
+    url: "https://medora-medical-equipments.vercel.app/",
+  },
+  {
+    slug: "havenly",
+    title: "Havenly",
+    category: "Property Marketplace",
+    description:
+      "Buy, rent, and sell apartments, villas, plots, and commercial spaces across India, with search by city and budget.",
+    url: "https://havenly-frontend-latest.vercel.app/",
+  },
+  {
+    slug: "renew",
+    title: "RENEW",
+    category: "Real Estate",
+    description:
+      "A worldwide real estate website with an immersive globe landing page and property search.",
+    url: "https://renew-phi.vercel.app/",
+  },
+  {
+    slug: "am-transport",
+    title: "AM Transport",
+    category: "Cab & Travel Booking",
+    description:
+      "A Kerala cab service website with online ride booking for airport, outstation, and tour trips.",
+    url: "https://am-transport-frontend.vercel.app/",
+  },
+  {
+    slug: "aurelia",
+    title: "Aurelia Events",
+    category: "Luxury Event Management",
+    description:
+      "A website for luxury weddings and celebrations, with a portfolio, service tiers, and enquiries.",
+    url: "https://aurelia-frontend-mnx5.vercel.app/",
+  },
+  {
+    slug: "eventora",
+    title: "Eventora",
+    category: "Event Planning",
+    description:
+      "A website for wedding, corporate, and social event planning, with services and a gallery of past events.",
+    url: "https://eventora-new.vercel.app/",
+  },
+  {
+    slug: "event-management-company",
+    title: "Event Management Company",
+    category: "Event Management",
+    description:
+      "A website for a Thrissur event organiser, presenting wedding services, packages, and a gallery.",
+    url: "https://events.dnv5l7hfekrke.amplifyapp.com/",
+  },
+];

@@ -50,7 +50,7 @@ export default function Header() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden items-center gap-6 xl:gap-8 lg:flex">
+        <nav className="hidden items-center gap-8 xl:flex">
           <Link
             href="/"
             className={`text-sm font-medium transition-colors hover:text-accent ${
@@ -71,10 +71,18 @@ export default function Header() {
               {sol.title}
             </Link>
           ))}
+          <Link
+            href="/portfolio"
+            className={`text-sm font-medium transition-colors hover:text-accent ${
+              pathname.startsWith("/portfolio") ? "text-accent" : "text-muted"
+            }`}
+          >
+            Portfolio
+          </Link>
         </nav>
 
         {/* CTA Button */}
-        <div className="hidden lg:block">
+        <div className="hidden xl:block">
           <a
             href={WHATSAPP_URL}
             target="_blank"
@@ -96,7 +104,7 @@ export default function Header() {
 
         {/* Mobile Menu Button */}
         <button
-          className="flex items-center justify-center rounded-full border border-white bg-white/30 p-2.5 text-foreground lg:hidden backdrop-blur-md shadow-sm"
+          className="flex items-center justify-center rounded-full border border-white bg-white/30 p-2.5 text-foreground xl:hidden backdrop-blur-md shadow-sm"
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
         >
@@ -114,7 +122,7 @@ export default function Header() {
 
       {/* Mobile Drawer */}
       {open && (
-        <div className="fixed inset-x-0 top-15 z-45 border-b border-white bg-white/95 p-6 backdrop-blur-xl lg:hidden max-h-[80vh] overflow-y-auto shadow-lg animate-in slide-in-from-top duration-200">
+        <div className="fixed inset-x-0 top-15 z-45 border-b border-white bg-white/95 p-6 backdrop-blur-xl xl:hidden max-h-[80vh] overflow-y-auto shadow-lg animate-in slide-in-from-top duration-200">
           <nav className="flex flex-col gap-4">
             <Link
               href="/"
@@ -133,6 +141,13 @@ export default function Header() {
                 {sol.title}
               </Link>
             ))}
+            <Link
+              href="/portfolio"
+              onClick={() => setOpen(false)}
+              className="text-sm font-semibold text-foreground hover:text-accent"
+            >
+              Portfolio
+            </Link>
             <a
               href={WHATSAPP_URL}
               target="_blank"

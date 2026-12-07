@@ -35,6 +35,9 @@ export default function Footer() {
                 <Link href="/" className="transition hover:text-white">Home</Link>
               </li>
               <li>
+                <Link href="/portfolio" className="transition hover:text-white">Portfolio</Link>
+              </li>
+              <li>
                 <Link href="/about" className="transition hover:text-white">About Us</Link>
               </li>
               <li>
