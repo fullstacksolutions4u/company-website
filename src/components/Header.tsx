@@ -60,6 +60,15 @@ export default function Header() {
             Home
           </Link>
 
+          <Link
+            href="/portfolio"
+            className={`text-sm font-medium transition-colors hover:text-accent ${
+              pathname.startsWith("/portfolio") ? "text-accent" : "text-muted"
+            }`}
+          >
+            Portfolio
+          </Link>
+
           {solutions.map((sol) => (
             <Link
               key={sol.slug}
@@ -71,14 +80,6 @@ export default function Header() {
               {sol.title}
             </Link>
           ))}
-          <Link
-            href="/portfolio"
-            className={`text-sm font-medium transition-colors hover:text-accent ${
-              pathname.startsWith("/portfolio") ? "text-accent" : "text-muted"
-            }`}
-          >
-            Portfolio
-          </Link>
         </nav>
 
         {/* CTA Button */}
@@ -131,6 +132,13 @@ export default function Header() {
             >
               Home
             </Link>
+            <Link
+              href="/portfolio"
+              onClick={() => setOpen(false)}
+              className="text-sm font-semibold text-foreground hover:text-accent"
+            >
+              Portfolio
+            </Link>
             {solutions.map((sol) => (
               <Link
                 key={sol.slug}
@@ -141,13 +149,6 @@ export default function Header() {
                 {sol.title}
               </Link>
             ))}
-            <Link
-              href="/portfolio"
-              onClick={() => setOpen(false)}
-              className="text-sm font-semibold text-foreground hover:text-accent"
-            >
-              Portfolio
-            </Link>
             <a
               href={WHATSAPP_URL}
               target="_blank"

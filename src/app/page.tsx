@@ -201,23 +201,16 @@ export default function Home() {
             </p>
 
             <div className="mt-4 flex flex-wrap items-center gap-4">
-              <button
-                onClick={() => document.getElementById("contact-section")?.scrollIntoView({ behavior: "smooth" })}
+              <Link
+                href="/portfolio"
                 className="group relative flex items-center justify-between gap-5 rounded-full border border-[#262626] bg-linear-to-b from-[#404040] to-[#000000] pl-7 pr-3 py-2.5 text-xs font-bold text-white tracking-wide shadow-[inset_0_1px_2px_rgba(255,255,255,0.45),0_10px_25px_rgba(0,0,0,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:scale-[1.02]"
               >
-                Free Consultation
+                Explore Our Projects
                 <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white text-[#000000] shadow-sm transition-transform duration-300 group-hover:translate-x-0.5">
                   <svg className="h-4 w-4 stroke-[2.5]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                   </svg>
                 </span>
-              </button>
-
-              <Link
-                href="/solutions"
-                className="group relative flex items-center gap-2.5 rounded-full border border-white/20 bg-white/10 hover:bg-white/20 px-7 py-3.5 text-xs font-bold text-white backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5"
-              >
-                Explore Services
               </Link>
             </div>
           </div>
